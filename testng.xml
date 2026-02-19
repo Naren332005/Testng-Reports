@@ -1,0 +1,13 @@
+<suite name="DemoSuite" verbose="2"> 
+
+  <test name="DemoTests"> 
+
+    <classes> 
+
+      <class name="MytestListners.DemoLogsReportsTest"/> 
+
+    </classes> 
+
+  </test> 
+
+</suite> 

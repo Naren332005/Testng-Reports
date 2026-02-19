@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [DemoSuite]" verbose="2">
+  <test thread-count="5" name="DemoTests(failed)" verbose="2">
+    <classes>
+      <class name="MytestListners.DemoLogsReportsTest">
+        <methods>
+          <include name="dependentTest"/>
+          <include name="failureTest"/>
+        </methods>
+      </class> <!-- MytestListners.DemoLogsReportsTest -->
+    </classes>
+  </test> <!-- DemoTests(failed) -->
+</suite> <!-- Failed suite [DemoSuite] -->
